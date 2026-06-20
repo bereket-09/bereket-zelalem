@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="14" fill="#0d0f12"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="12.5" fill="none" stroke="#5BC8A5" stroke-opacity="0.35" stroke-width="1.5"/>
+  <text x="50%" y="50%" dy="0.34em" text-anchor="middle"
+        font-family="'Space Grotesk', 'Segoe UI', Helvetica, Arial, sans-serif"
+        font-size="34" font-weight="700" letter-spacing="-1">
+    <tspan fill="#ECE9E3">B</tspan><tspan fill="#5BC8A5">Z</tspan>
+  </text>
+</svg>

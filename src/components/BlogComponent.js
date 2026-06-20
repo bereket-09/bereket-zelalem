@@ -79,7 +79,7 @@ const BlogComponent = (props) => {
   const { name, tags, date, imgSrc, link } = props.blog;
   return (
     <Container variants={Item}>
-      <Box target="_blank" href={`${link}`}>
+      <Box target="_blank" rel="noreferrer" href={`${link}`}>
         <Image img={imgSrc} />
         <Title>{name}</Title>
         <HashTags>

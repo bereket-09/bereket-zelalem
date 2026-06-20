@@ -81,7 +81,7 @@ const Intro = () => {
                 <Text>
                     <h1>Hi,</h1>
                     <h3>I'm Bereket.</h3>
-                    <h6>I design and Code simple yet beautiful websites and Apps.</h6>
+                    <h6>A Full Stack Developer & VAS Engineer building scalable web apps and telecom platforms used by millions.</h6>
                 </Text>
             </SubBox>
             <SubBox>

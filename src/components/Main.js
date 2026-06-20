@@ -145,7 +145,7 @@ const Main = () => {
                 <span style={{ fontSize: '1.5rem', marginTop: '20px' }}>Welcome 👋 , Please click here to Continue ! </span>
             </Center>
 
-            <Contact target="_blank" href="mailto:bereketyezelalem@gmail.com">
+            <Contact target="_blank" rel="noreferrer" href="mailto:bereketyezelalem@gmail.com">
                 <motion.h2
                 initial={{
                     y:-200,

@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import React from "react";
 // import { NavLink } from 'react-router-dom'
 import styled from "styled-components";
-import { Facebook, Github, Twitter, YouTube } from "../components/AllSvgs";
+import { Facebook, Github, Twitter } from "../components/AllSvgs";
 import { DarkTheme } from "../components/Themes";
 
 const Icons = styled.div`
@@ -38,7 +38,7 @@ const SocialIcons = (props) => {
       >
         <a
           style={{ color: "inherit" }}
-          target="_blank"
+          target="_blank" rel="noreferrer"
           href={"https://github.com/bereket-09"}
         >
           <Github
@@ -55,7 +55,7 @@ const SocialIcons = (props) => {
       >
         <a
           style={{ color: "inherit" }}
-          target="_blank"
+          target="_blank" rel="noreferrer"
           href={"https://twitter.com/ye_zelalem"}
         >
           <Twitter
@@ -72,7 +72,7 @@ const SocialIcons = (props) => {
       >
         <a
           style={{ color: "inherit" }}
-          target="_blank"
+          target="_blank" rel="noreferrer"
           href={"https://facebook.com/bereket.zelalem.2"}
         >
           <Facebook
@@ -89,7 +89,7 @@ const SocialIcons = (props) => {
       >
         <a
           style={{ color: "inherit" }}
-          target="_blank"
+          target="_blank" rel="noreferrer"
           href={"https://youtube.com"}
         >
           <YouTube

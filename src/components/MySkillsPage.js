@@ -1,7 +1,7 @@
 import React from 'react'
 import styled, { ThemeProvider } from 'styled-components'
 import {lightTheme} from './Themes';
-import { Design, Develope} from './AllSvgs';
+import { Develope} from './AllSvgs';
 
 
 import LogoComponent from '../subComponents/LogoComponent';
@@ -96,18 +96,18 @@ const MySkillsPage = () => {
     <Develope width={40} height={40} /> Full Stack Developer
 </Title>
 <Description>
-I design impactful and minimalist solutions, bringing ideas to life with cutting-edge technology.
+I design, build and ship enterprise-grade web apps, APIs and cloud-native platforms — from idea to production.
 </Description>
 <Description>
-<strong>I design, code, and problem-solve.</strong>
+<strong>What I do</strong>
         <p>
-Web and mobile apps , backend systems, and RestAPI integrations.
+Backend services, scalable APIs, responsive frontends, database design and third-party / payment integrations.
 </p>
 </Description>
 <Description>
 <strong>Languages and Tools </strong>
         <p>
- MEAN stack, Flutter, Laravel, NodeJS, Firebase, MongoDB MySQL, as well as Figma for design.
+Node.js, NestJS, Spring Boot, React, Next.js, Angular, Laravel, TypeScript, Java, MongoDB, PostgreSQL & Redis.
 </p>
 </Description>
 
@@ -116,21 +116,21 @@ Web and mobile apps , backend systems, and RestAPI integrations.
 
             <Main>
 <Title>
-    <Develope width={40} height={40} /> VAS Platform Engineer
+    <Develope width={40} height={40} /> VAS & Platform Engineer
 </Title>
 <Description>
- Delivering exceptional Value Adding Services with quality and ease of use in a prominent telecom company.
+ Building telecom-grade digital channels and value-added services that stay reliable at millions of transactions a day.
 </Description>
 <Description>
 <strong>Platforms I work on</strong>
 <p>
-USSD , SMSC , MMSC , DMC , OTA , VoiceMail and CRBT etc...
+USSD, SMS, chatbots, M-PESA & FinTech flows, SMPP, Diameter, charging, CRM, BSS and SDP integrations.
 </p>
 </Description>
 <Description>
-<strong>SKills</strong>
+<strong>DevOps & Cloud</strong>
 <p>
-Docker & Containers, Virtual Machines, Java & Maven, System Integration, RestAPI, Bash, DevOps, Clusters and beyond!
+Docker, Kubernetes (TKG), CI/CD, Helm, ArgoCD, Ansible, Grafana, Prometheus and Linux administration.
 </p>
 </Description>
 
