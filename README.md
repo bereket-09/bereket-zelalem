@@ -1,8 +1,8 @@
 # Bereket Zelalem — Portfolio
 
-Personal portfolio of **Bereket Zelalem** — senior backend & full-stack engineer, AI-focused builder, multi-region technical lead (LATAM · EMEA · APAC) and founder of [Roha Labs](https://rohalabs.pro.et).
+Personal portfolio of **Bereket Zelalem** — full-stack developer, senior backend engineer, AI developer, international 24/7 team lead and founder of [Roha Labs](https://rohalabs.pro.et).
 
-**Live:** https://bereket-zelalem.vercel.app
+**Live:** https://portfolio.bz-solutions.com
 
 ## What's on the page
 

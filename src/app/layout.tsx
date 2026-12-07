@@ -14,10 +14,10 @@ const pacifico = Pacifico({ variable: "--font-pacifico", subsets: ["latin"], wei
 
 const title = "Bereket Zelalem — Full-Stack Developer, Team Lead & AI Developer";
 const description =
-  "Senior backend & full-stack engineer, AI-focused builder and multi-region technical lead (LATAM · EMEA · APAC). Carrier-grade telecom platforms, ERPs, mobile apps and AI products — 30+ shipped.";
+  "Full-stack developer, senior backend engineer, AI developer and international 24/7 team lead. Telecom & VAS platforms, web and mobile apps and AI products — 30+ shipped.";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://bereket-zelalem.vercel.app"),
+  metadataBase: new URL("https://portfolio.bz-solutions.com"),
   title,
   description,
   keywords: [
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     type: "website",
     title,
     description,
-    url: "https://bereket-zelalem.vercel.app",
+    url: "https://portfolio.bz-solutions.com",
     siteName: "Bereket Zelalem",
     images: [{ url: "/work/nova-sms-overview.webp", width: 1600, height: 1000, alt: "Nova SMS — one of the platforms Bereket built" }],
   },

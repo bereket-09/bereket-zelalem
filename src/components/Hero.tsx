@@ -92,9 +92,9 @@ export function Hero() {
           </motion.p>
 
           <motion.p {...fade(0.4)} className="mt-5 max-w-lg text-[0.95rem] leading-relaxed text-muted">
-            <b className="font-medium text-fg">5+ years</b> building telecom platforms, web and mobile apps and AI
-            products. I lead an engineering team across{" "}
-            <b className="font-medium text-fg">LATAM, EMEA and APAC</b>, and build products at{" "}
+            <b className="font-medium text-fg">5+ years</b> as a full-stack and backend engineer, telecom &amp; VAS engineer
+            and AI developer. I&apos;m an <b className="font-medium text-fg">international 24/7 team lead</b>, a project
+            manager and open-source contributor, and I build products at{" "}
             <a
               href={person.links.roha}
               target="_blank"

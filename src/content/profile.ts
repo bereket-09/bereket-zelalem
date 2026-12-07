@@ -19,7 +19,7 @@ export const person = {
 /** Rotating role line in the hero. */
 export const roles = [
   "Senior Backend Engineer",
-  "Team Lead · LATAM · EMEA · APAC",
+  "Team Lead",
   "AI-focused Full-Stack Developer",
   "Mobile App Developer",
   "Telecom & VAS Specialist",
@@ -29,17 +29,17 @@ export const roles = [
 export const stats = [
   { value: "5+", label: "Years in production software" },
   { value: "30+", label: "Products shipped" },
-  { value: "3", label: "Regions led, 24/7" },
+  { value: "24/7", label: "International team lead" },
   { value: "Millions", label: "Transactions served daily" },
 ];
 
 export const whatIDo = [
-  { id: "backend", title: "Backend & architecture", line: "Distributed, event-driven services built for carrier-scale load." },
-  { id: "telecom", title: "Telecom & VAS", line: "USSD, SMSC, SS7, charging and the mobile core — end to end." },
-  { id: "ai", title: "AI-focused development", line: "Assistants, agents and AI features inside real products." },
   { id: "fullstack", title: "Full-stack & mobile", line: "Web apps, dashboards and iOS / Android apps people keep using." },
-  { id: "devops", title: "DevOps & infrastructure", line: "CI/CD, Kubernetes, observability and on-site installs." },
-  { id: "lead", title: "Team leadership", line: "Leading L1/L2 engineers and developers across three regions." },
+  { id: "backend", title: "Backend & DevOps", line: "Scalable services and APIs, shipped with CI/CD, Kubernetes and monitoring." },
+  { id: "ai", title: "AI development", line: "Assistants, agents and AI features inside real products." },
+  { id: "telecom", title: "Telecom & VAS", line: "USSD, SMSC, SS7, charging and the mobile core — end to end." },
+  { id: "lead", title: "Team lead & project manager", line: "Leading an international 24/7 team and delivering projects on time." },
+  { id: "oss", title: "Open source", line: "Mac apps, developer tools and platforms anyone can download and use." },
 ];
 
 /** The products shown on the portfolio — a handful; the rest live on Roha Labs. */
@@ -55,10 +55,10 @@ export const experience: Company[] = [
     period: "Oct 2026 — Present",
     roles: [
       {
-        title: "Technical Support Lead",
+        title: "Team Lead",
         period: "Oct 2026 — Present",
         summary:
-          "Lead 24/7 support and delivery for telecom & VAS products across LATAM, EMEA and APAC, managing L1/L2 support engineers and developers.",
+          "Lead an international 24/7 team of engineers and developers delivering and running telecom & VAS products for operators.",
       },
     ],
   },
@@ -94,7 +94,8 @@ export const experience: Company[] = [
       {
         title: "Manager — Digital Channels Development & Operations",
         period: "Feb 2026 — Jun 2026",
-        summary: "Led digital channels — mobile apps, chatbots and platforms — and the engineers building them.",
+        summary:
+          "Managed the digital channels team, delivering the mobile apps, media apps, websites and other digital solutions Safaricom needed.",
       },
       {
         title: "VAS Systems Engineer / Developer",
