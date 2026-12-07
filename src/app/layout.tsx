@@ -12,28 +12,36 @@ const instrument = Instrument_Serif({
 });
 const pacifico = Pacifico({ variable: "--font-pacifico", subsets: ["latin"], weight: "400" });
 
+const site = "https://portfolio.bz-solutions.com";
 const title = "Bereket Zelalem — Senior Full-Stack Developer, Team Lead & AI Developer";
 const description =
-  "Full-stack developer, senior backend engineer, AI developer and international 24/7 team lead. Telecom & VAS platforms, web and mobile apps and AI products — 30+ shipped.";
+  "Bereket Zelalem is a senior full-stack developer, AI developer and international 24/7 team lead in Addis Ababa, Ethiopia. Telecom & VAS platforms, web and mobile apps and AI products — 30+ shipped.";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://portfolio.bz-solutions.com"),
-  title,
+  metadataBase: new URL(site),
+  title: { default: title, template: "%s — Bereket Zelalem" },
   description,
+  applicationName: "Bereket Zelalem",
   keywords: [
-    "Bereket Zelalem", "senior backend engineer", "full-stack developer", "team lead",
-    "telecom", "VAS", "USSD", "SMPP", "SS7", "AI developer", "mobile developer", "Ethiopia",
+    "Bereket Zelalem", "Bereket Zelalem portfolio", "senior full-stack developer", "senior backend engineer",
+    "team lead", "AI developer", "telecom engineer", "VAS engineer", "USSD", "SMPP", "SS7",
+    "mobile app developer", "software engineer Ethiopia", "Addis Ababa developer", "Roha Labs",
   ],
-  authors: [{ name: "Bereket Zelalem" }],
+  authors: [{ name: "Bereket Zelalem", url: site }],
+  creator: "Bereket Zelalem",
+  alternates: { canonical: "/" },
+  robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large" } },
   openGraph: {
-    type: "website",
+    type: "profile",
+    firstName: "Bereket",
+    lastName: "Zelalem",
     title,
     description,
-    url: "https://portfolio.bz-solutions.com",
+    url: site,
     siteName: "Bereket Zelalem",
-    images: [{ url: "/work/nova-sms-overview.webp", width: 1600, height: 1000, alt: "Nova SMS — one of the platforms Bereket built" }],
+    locale: "en_US",
   },
-  twitter: { card: "summary_large_image", title, description, images: ["/work/nova-sms-overview.webp"] },
+  twitter: { card: "summary_large_image", title, description },
   icons: {
     icon: [{ url: "/favicon.svg", type: "image/svg+xml" }, { url: "/favicon.ico" }],
     apple: "/apple-touch-icon.png",
