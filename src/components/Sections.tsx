@@ -18,7 +18,7 @@ export function WhatIDo() {
         {whatIDo.map((w, i) => (
           <Reveal key={w.id} delay={(i % 3) * 0.06} className="bg-ink-2">
             <div className="h-full p-7">
-              <p className="font-mono text-xs text-cyan">0{i + 1}</p>
+              <p className="font-mono text-xs text-accent2">0{i + 1}</p>
               <h3 className="mt-3 text-xl font-semibold">{w.title}</h3>
               <p className="mt-2 text-muted">{w.line}</p>
             </div>
@@ -39,7 +39,7 @@ function Card({ p }: { p: Project }) {
       rel="noreferrer"
       className="group block overflow-hidden rounded-2xl border border-line bg-panel transition-colors hover:border-line-2"
     >
-      <div className={`relative aspect-[16/10] overflow-hidden ${shot.phone ? "bg-gradient-to-br from-violet/20 via-panel to-cyan/10" : "bg-ink-2"}`}>
+      <div className={`relative aspect-[16/10] overflow-hidden ${shot.phone ? "bg-gradient-to-br from-accent/20 via-panel to-accent2/10" : "bg-ink-2"}`}>
         <Image
           src={shot.src}
           alt={shot.alt}
@@ -53,7 +53,7 @@ function Card({ p }: { p: Project }) {
         <p className="font-mono text-[0.68rem] uppercase tracking-wider text-faint">{p.industry}</p>
         <h3 className="mt-1.5 flex items-center justify-between gap-2 text-lg font-semibold">
           {p.name}
-          <ArrowUpRight className="size-4 text-faint transition-colors group-hover:text-cyan" />
+          <ArrowUpRight className="size-4 text-faint transition-colors group-hover:text-accent2" />
         </h3>
         <p className="mt-1.5 text-sm text-muted">{p.tagline ?? p.kind}</p>
       </div>
@@ -83,7 +83,7 @@ export function Work() {
           href={person.links.rohaWork}
           target="_blank"
           rel="noreferrer"
-          className="group mt-6 flex flex-col items-start justify-between gap-4 rounded-2xl border border-line-2 bg-panel p-6 transition-colors hover:border-violet/50 sm:flex-row sm:items-center md:p-8"
+          className="group mt-6 flex flex-col items-start justify-between gap-4 rounded-2xl border border-line-2 bg-panel p-6 transition-colors hover:border-accent/50 sm:flex-row sm:items-center md:p-8"
         >
           <div>
             <p className="text-xl font-semibold md:text-2xl">30+ more products on Roha Labs</p>
@@ -124,9 +124,9 @@ export function Experience() {
                 <ol className="mt-5 ml-5 space-y-5 border-l border-line-2 pl-6">
                   {c.roles.map((r) => (
                     <li key={r.title} className="relative">
-                      <span aria-hidden className="absolute -left-[30px] top-1.5 size-2.5 rounded-full border-2 border-cyan bg-ink" />
+                      <span aria-hidden className="absolute -left-[30px] top-1.5 size-2.5 rounded-full border-2 border-accent2 bg-ink" />
                       <h4 className="font-medium">{r.title}</h4>
-                      <p className="font-mono text-xs text-cyan">{r.period}</p>
+                      <p className="font-mono text-xs text-accent2">{r.period}</p>
                       <p className="mt-1.5 text-muted">{r.summary}</p>
                     </li>
                   ))}
@@ -146,8 +146,17 @@ export function Contact() {
     <section id="contact" className="px-5 pb-12 pt-8 md:px-8">
       <Reveal>
         <div className="relative mx-auto max-w-6xl overflow-hidden rounded-[2rem] border border-line-2 px-6 py-20 text-center md:py-24">
-          <div aria-hidden className="pointer-events-none absolute left-1/2 top-1/2 size-[36rem] -translate-x-1/2 -translate-y-1/2 rounded-full bg-violet/20 blur-[130px]" />
+          <div aria-hidden className="pointer-events-none absolute left-1/2 top-1/2 size-[36rem] -translate-x-1/2 -translate-y-1/2 rounded-full bg-accent/20 blur-[130px]" />
           <div className="relative">
+            <div className="mx-auto mb-8 w-fit">
+              <div className="bg-gradient-brand mx-auto w-fit rounded-full p-[3px] shadow-[0_20px_60px_-15px_rgb(79_124_255/0.6)]">
+                <div className="relative size-36 overflow-hidden rounded-full bg-panel-2 md:size-44">
+                  <Image src="/avatar.png" alt="Illustrated portrait of Bereket Zelalem" fill sizes="176px" className="object-cover object-top" />
+                </div>
+              </div>
+              <p className="mt-4 font-medium">{person.name}</p>
+              <p className="font-mono text-xs text-faint">Full-Stack Developer · Team Lead · AI Developer</p>
+            </div>
             <h2 className="mx-auto max-w-3xl text-3xl font-semibold leading-tight md:text-5xl">
               Let&apos;s work together.
             </h2>

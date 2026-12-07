@@ -28,7 +28,7 @@ export function SectionHead({
   return (
     <div className={`mb-10 md:mb-12 ${center ? "mx-auto max-w-3xl text-center" : "max-w-3xl"}`}>
       <p className={`eyebrow flex items-center gap-3 ${center ? "justify-center" : ""}`}>
-        <span className="text-cyan">{index}</span>
+        <span className="text-accent2">{index}</span>
         <span className="h-px w-8 bg-line-2" aria-hidden />
         {eyebrow}
       </p>
@@ -43,7 +43,7 @@ export function Chip({ children, tone = "default" }: { children: ReactNode; tone
     <span
       className={`inline-flex items-center rounded-full border px-2.5 py-1 font-mono text-[0.7rem] leading-none ${
         tone === "accent"
-          ? "border-violet/30 bg-violet/10 text-violet"
+          ? "border-accent/30 bg-accent/10 text-accent"
           : "border-line bg-white/[0.03] text-muted"
       }`}
     >
@@ -81,7 +81,7 @@ export function Frame({
         <span className="size-2.5 rounded-full bg-[#febc2e]/80" />
         <span className="size-2.5 rounded-full bg-[#28c840]/80" />
       </div>
-      <div className={`relative ${ratio} ${phone ? "bg-gradient-to-br from-violet/20 via-panel to-cyan/10" : "bg-ink-2"}`}>
+      <div className={`relative ${ratio} ${phone ? "bg-gradient-to-br from-accent/20 via-panel to-accent2/10" : "bg-ink-2"}`}>
         <Image
           src={src}
           alt={alt}

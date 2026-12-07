@@ -15,7 +15,7 @@ function Deck() {
   const front = useTransform(scrollY, [0, 600], [0, 8]);
 
   return (
-    <div className="relative mx-auto aspect-[1/0.88] w-full max-w-[540px]">
+    <div className="relative mx-auto aspect-[1/0.88] w-full max-w-[600px]">
       <motion.div
         style={{ y: back }}
         initial={{ opacity: 0, x: 30, rotate: -8 }}
@@ -73,13 +73,13 @@ export function Hero() {
     <section id="top" className="relative overflow-hidden">
       <div aria-hidden className="pointer-events-none absolute inset-0">
         <div className="bg-grid mask-fade-b absolute inset-0 opacity-60" />
-        <div className="absolute -left-40 top-10 size-[34rem] rounded-full bg-violet/15 blur-[120px]" />
-        <div className="absolute -right-40 top-40 size-[30rem] rounded-full bg-cyan/10 blur-[120px]" />
+        <div className="absolute -left-40 top-10 size-[34rem] rounded-full bg-accent/15 blur-[120px]" />
+        <div className="absolute -right-40 top-40 size-[30rem] rounded-full bg-accent2/10 blur-[120px]" />
       </div>
 
-      <div className="relative mx-auto grid min-h-[100dvh] max-w-6xl items-center gap-14 px-5 pb-16 pt-28 md:px-8 lg:grid-cols-[1.1fr_0.9fr] lg:gap-10">
+      <div className="relative mx-auto grid min-h-[100dvh] max-w-6xl items-center gap-16 px-5 pb-16 pt-28 md:px-8 lg:grid-cols-[1fr_1fr] lg:gap-20">
         <div>
-          <motion.p {...fade(0.1)} className="font-mono text-sm text-cyan">
+          <motion.p {...fade(0.1)} className="font-mono text-sm text-accent2">
             Hi, my name is
           </motion.p>
 
@@ -87,19 +87,19 @@ export function Hero() {
             Bereket <span className="text-gradient">Zelalem.</span>
           </motion.h1>
 
-          <motion.p {...fade(0.3)} className="mt-4 text-2xl font-medium text-muted sm:text-3xl">
-            Senior Backend Engineer &amp; Technical Support Lead.
+          <motion.p {...fade(0.3)} className="mt-7 text-xl font-medium text-fg/80 sm:text-2xl">
+            Full-Stack Developer, Team Lead &amp; AI Developer.
           </motion.p>
 
-          <motion.p {...fade(0.4)} className="mt-6 max-w-xl leading-relaxed text-muted md:text-lg">
-            I have <b className="font-medium text-fg">5+ years</b> building telecom platforms, web and mobile apps and AI
-            products. Today I lead 24/7 technical support across{" "}
+          <motion.p {...fade(0.4)} className="mt-5 max-w-lg text-[0.95rem] leading-relaxed text-muted">
+            <b className="font-medium text-fg">5+ years</b> building telecom platforms, web and mobile apps and AI
+            products. I lead an engineering team across{" "}
             <b className="font-medium text-fg">LATAM, EMEA and APAC</b>, and build products at{" "}
             <a
               href={person.links.roha}
               target="_blank"
               rel="noreferrer"
-              className="text-fg underline decoration-violet/60 underline-offset-4 hover:decoration-cyan"
+              className="text-fg underline decoration-accent/60 underline-offset-4 hover:decoration-accent2"
             >
               Roha Labs
             </a>
@@ -124,12 +124,11 @@ export function Hero() {
             >
               Get in touch
             </a>
-            <a href={person.links.linkedin} target="_blank" rel="noreferrer" className="ml-1 font-mono text-sm text-muted hover:text-fg">
-              LinkedIn ↗
-            </a>
-            <a href={person.links.github} target="_blank" rel="noreferrer" className="font-mono text-sm text-muted hover:text-fg">
-              GitHub ↗
-            </a>
+          </motion.div>
+          <motion.div {...fade(0.55)} className="mt-6 flex items-center gap-5 font-mono text-sm text-muted">
+            <a href={person.links.linkedin} target="_blank" rel="noreferrer" className="hover:text-fg">LinkedIn ↗</a>
+            <a href={person.links.github} target="_blank" rel="noreferrer" className="hover:text-fg">GitHub ↗</a>
+            <a href={`mailto:${person.email}`} className="hover:text-fg">Email ↗</a>
           </motion.div>
         </div>
 

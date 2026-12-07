@@ -12,7 +12,7 @@ const instrument = Instrument_Serif({
 });
 const pacifico = Pacifico({ variable: "--font-pacifico", subsets: ["latin"], weight: "400" });
 
-const title = "Bereket Zelalem — Senior Engineer, Team Lead & Builder";
+const title = "Bereket Zelalem — Full-Stack Developer, Team Lead & AI Developer";
 const description =
   "Senior backend & full-stack engineer, AI-focused builder and multi-region technical lead (LATAM · EMEA · APAC). Carrier-grade telecom platforms, ERPs, mobile apps and AI products — 30+ shipped.";
 
