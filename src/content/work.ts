@@ -102,14 +102,14 @@ export const projects: Project[] = [
   },
   {
     slug: "termdeck",
-    name: "TermDeck",
+    name: "RohaXterm",
     kind: "Native macOS app",
     industry: "Developer tools",
     caps: ["desktop", "ai"],
     featured: true,
     dark: true,
     summary:
-      "A native macOS session manager for SSH, SFTP, RDP and AWS SSM. Saved sessions in a folder tree, a Keychain vault, a file browser beside every tab, live server stats, and AI agents that can run commands without ever seeing a password.",
+      "RohaXterm (formerly TermDeck): a free, open-source macOS session manager for SSH, SFTP, RDP, VNC, Telnet and AWS SSM. Saved sessions in a folder tree, a Keychain vault, a file browser beside every tab, a command palette and snippets, live server stats, and AI agents that can run commands without ever seeing a password.",
     images: [
       { src: "/work/apps/termdeck-terminal.webp", alt: "Session tree, SSH terminal and live server stats" },
       { src: "/work/apps/termdeck-sftp.webp", alt: "SFTP browser next to the terminal" },
