@@ -15,7 +15,7 @@ function Deck() {
   const front = useTransform(scrollY, [0, 600], [0, 8]);
 
   return (
-    <div className="relative mx-auto aspect-[1/0.88] w-full max-w-[600px]">
+    <div className="relative mx-auto aspect-[1/0.88] w-full max-w-[760px]">
       <motion.div
         style={{ y: back }}
         initial={{ opacity: 0, x: 30, rotate: -8 }}
@@ -77,21 +77,21 @@ export function Hero() {
         <div className="absolute -right-40 top-40 size-[30rem] rounded-full bg-accent2/10 blur-[120px]" />
       </div>
 
-      <div className="relative mx-auto grid min-h-[100dvh] max-w-6xl items-center gap-16 px-5 pb-16 pt-28 md:px-8 lg:grid-cols-[1fr_1fr] lg:gap-20">
+      <div className="relative grid min-h-[100dvh] items-center gap-16 px-5 pb-20 pt-32 md:px-12 lg:grid-cols-2 lg:gap-24 xl:gap-36 xl:px-24">
         <div>
-          <motion.p {...fade(0.1)} className="font-mono text-sm text-accent2">
+          <motion.p {...fade(0.1)} className="font-mono text-base text-accent2">
             Hi, my name is
           </motion.p>
 
-          <motion.h1 {...fade(0.2)} className="mt-4 text-5xl font-semibold leading-[1.02] sm:text-6xl lg:text-7xl">
+          <motion.h1 {...fade(0.2)} className="mt-5 text-5xl font-semibold leading-[1.0] sm:text-6xl lg:text-7xl xl:text-8xl">
             Bereket <span className="text-gradient">Zelalem.</span>
           </motion.h1>
 
-          <motion.p {...fade(0.3)} className="mt-7 text-xl font-medium text-fg/80 sm:text-2xl">
-            Full-Stack Developer, Team Lead &amp; AI Developer.
+          <motion.p {...fade(0.3)} className="mt-9 text-xl font-medium text-fg/85 sm:text-2xl xl:text-3xl">
+            Senior Full-Stack Developer, Team Lead &amp; AI Developer.
           </motion.p>
 
-          <motion.p {...fade(0.4)} className="mt-5 max-w-lg text-[0.95rem] leading-relaxed text-muted">
+          <motion.p {...fade(0.4)} className="mt-6 max-w-xl text-base leading-relaxed text-muted xl:text-lg">
             <b className="font-medium text-fg">5+ years</b> as a full-stack and backend engineer, telecom &amp; VAS engineer
             and AI developer. I&apos;m an <b className="font-medium text-fg">international 24/7 team lead</b>, a project
             manager and open-source contributor, and I build products at{" "}
@@ -106,26 +106,26 @@ export function Hero() {
             .
           </motion.p>
 
-          <motion.p {...fade(0.45)} className="mt-5 flex items-center gap-2 font-mono text-xs text-faint">
+          <motion.p {...fade(0.45)} className="mt-7 flex items-center gap-2 font-mono text-sm text-faint">
             <span className="animate-pulse-dot size-1.5 rounded-full bg-mint" />
             Open to senior &amp; lead roles · {person.location}
           </motion.p>
 
-          <motion.div {...fade(0.5)} className="mt-8 flex flex-wrap items-center gap-3">
+          <motion.div {...fade(0.5)} className="mt-10 flex flex-wrap items-center gap-3">
             <a
               href="#work"
-              className="bg-gradient-brand inline-flex items-center gap-2 rounded-full px-6 py-3 font-medium text-ink transition-transform hover:-translate-y-0.5"
+              className="bg-gradient-brand inline-flex items-center gap-2 rounded-full px-7 py-3.5 font-medium text-ink transition-transform hover:-translate-y-0.5"
             >
               View my work <ArrowUpRight />
             </a>
             <a
               href="#contact"
-              className="inline-flex items-center rounded-full border border-line-2 px-6 py-3 font-medium transition-colors hover:bg-white/5"
+              className="inline-flex items-center rounded-full border border-line-2 px-7 py-3.5 font-medium transition-colors hover:bg-white/5"
             >
               Get in touch
             </a>
           </motion.div>
-          <motion.div {...fade(0.55)} className="mt-6 flex items-center gap-5 font-mono text-sm text-muted">
+          <motion.div {...fade(0.55)} className="mt-8 flex items-center gap-6 font-mono text-sm text-muted">
             <a href={person.links.linkedin} target="_blank" rel="noreferrer" className="hover:text-fg">LinkedIn ↗</a>
             <a href={person.links.github} target="_blank" rel="noreferrer" className="hover:text-fg">GitHub ↗</a>
             <a href={`mailto:${person.email}`} className="hover:text-fg">Email ↗</a>

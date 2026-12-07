@@ -46,12 +46,22 @@ export const whatIDo = [
 export const selectedSlugs = ["nova-sms", "devicelens", "auramed-pharmacy", "digital-campus", "termdeck", "kemer"];
 
 export type Role = { title: string; period: string; summary: string };
-export type Company = { company: string; initials: string; period: string; roles: Role[] };
+export type Company = {
+  company: string;
+  initials: string;
+  period: string;
+  roles: Role[];
+  /** Square logo in /public/logos; companies without one show their initials. */
+  logo?: string;
+  /** Logos that are a mark on transparency get a light tile. */
+  logoOnLight?: boolean;
+};
 
 export const experience: Company[] = [
   {
     company: "PAiCore Technology",
     initials: "Pi",
+    logo: "/logos/paicore.png",
     period: "Oct 2026 — Present",
     roles: [
       {
@@ -65,6 +75,7 @@ export const experience: Company[] = [
   {
     company: "Infra Tech Software Services",
     initials: "IT",
+    logo: "/logos/infratech.png",
     period: "May 2026 — Present",
     roles: [
       {
@@ -77,6 +88,7 @@ export const experience: Company[] = [
   {
     company: "Roha Labs",
     initials: "RL",
+    logo: "/logos/roha.svg",
     period: "2024 — Present",
     roles: [
       {
@@ -89,6 +101,8 @@ export const experience: Company[] = [
   {
     company: "Safaricom Ethiopia",
     initials: "S",
+    logo: "/logos/safaricom.svg",
+    logoOnLight: true,
     period: "Apr 2023 — Jun 2026",
     roles: [
       {
@@ -119,6 +133,19 @@ export const experience: Company[] = [
         title: "Full-Stack Developer",
         period: "Sep 2022 — Jun 2023",
         summary: "Full-stack web apps with Angular, React and Node.js for local and international clients.",
+      },
+    ],
+  },
+  {
+    company: "Tikus Delivery",
+    initials: "TD",
+    period: "Apr 2022 — Jun 2022",
+    logo: "/logos/tikus.png",
+    roles: [
+      {
+        title: "Quality Assurance & Release Engineer",
+        period: "Apr 2022 — Jun 2022",
+        summary: "Owned testing, release quality and deployments for the Tikus delivery platform.",
       },
     ],
   },

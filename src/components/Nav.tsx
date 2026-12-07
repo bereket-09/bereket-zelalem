@@ -39,7 +39,7 @@ export function Nav() {
       }`}
     >
       <ScrollProgress />
-      <nav className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5 md:px-8" aria-label="Main">
+      <nav className="flex h-16 items-center justify-between px-5 md:px-12 xl:px-24" aria-label="Main">
         <a href="#top" aria-label="Bereket Zelalem — home" className="text-[1.7rem] transition-transform hover:scale-105">
           <Logo />
         </a>
