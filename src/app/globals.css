@@ -11,8 +11,8 @@
   --color-fg: #eef0f7;
   --color-muted: #a2a9bd;
   --color-faint: #6a7290;
-  --color-accent: #ff6a3d;
-  --color-accent2: #ffb547;
+  --color-accent: #10b981;
+  --color-accent2: #2dd4bf;
   --color-amber: #fbbf24;
   --color-mint: #34d399;
 
@@ -92,7 +92,7 @@ body {
 }
 
 ::selection {
-  background: rgb(255 106 61 / 0.35);
+  background: rgb(16 185 129 / 0.35);
   color: #fff;
 }
 

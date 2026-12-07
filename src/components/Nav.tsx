@@ -16,9 +16,9 @@ function ScrollProgress() {
 }
 
 const links = [
-  { href: "#about", label: "About" },
-  { href: "#work", label: "Work" },
   { href: "#experience", label: "Experience" },
+  { href: "#work", label: "Work" },
+  { href: "#about", label: "About" },
 ];
 
 export function Nav() {
