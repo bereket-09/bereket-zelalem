@@ -26,14 +26,14 @@ export function SectionHead({
 }) {
   const center = align === "center";
   return (
-    <div className={`mb-12 md:mb-16 ${center ? "mx-auto max-w-3xl text-center" : "max-w-3xl"}`}>
+    <div className={`mb-10 md:mb-12 ${center ? "mx-auto max-w-3xl text-center" : "max-w-3xl"}`}>
       <p className={`eyebrow flex items-center gap-3 ${center ? "justify-center" : ""}`}>
         <span className="text-cyan">{index}</span>
         <span className="h-px w-8 bg-line-2" aria-hidden />
         {eyebrow}
       </p>
-      <h2 className="mt-5 text-4xl font-semibold leading-[1.05] md:text-6xl">{title}</h2>
-      {lead && <p className="mt-5 text-lg leading-relaxed text-muted">{lead}</p>}
+      <h2 className="mt-4 text-3xl font-semibold leading-tight md:text-4xl">{title}</h2>
+      {lead && <p className="mt-4 text-lg leading-relaxed text-muted">{lead}</p>}
     </div>
   );
 }

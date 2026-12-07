@@ -7,15 +7,11 @@ import { ArrowUpRight, Logo, SectionHead } from "./ui";
 /* ── What I do ───────────────────────────────────────────────── */
 export function WhatIDo() {
   return (
-    <section id="about" className="mx-auto max-w-[90rem] px-5 py-24 md:px-8 md:py-32">
+    <section id="about" className="mx-auto max-w-6xl px-5 py-24 md:px-8 md:py-32">
       <SectionHead
         index="01"
-        eyebrow="What I do"
-        title={
-          <>
-            Backend to mobile, <span className="font-serif font-normal italic text-gradient">and the team behind it</span>.
-          </>
-        }
+        eyebrow="About"
+        title="What I do."
         lead="I design, build and run software end to end — and lead the people who keep it running."
       />
       <div className="grid gap-px overflow-hidden rounded-3xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-3">
@@ -68,15 +64,11 @@ function Card({ p }: { p: Project }) {
 export function Work() {
   const list = selectedSlugs.map((s) => projects.find((p) => p.slug === s)).filter(Boolean) as Project[];
   return (
-    <section id="work" className="mx-auto max-w-[90rem] px-5 py-24 md:px-8 md:py-32">
+    <section id="work" className="mx-auto max-w-6xl px-5 py-24 md:px-8 md:py-32">
       <SectionHead
         index="02"
         eyebrow="Selected work"
-        title={
-          <>
-            A few things <span className="font-serif font-normal italic text-gradient">I&apos;ve built</span>.
-          </>
-        }
+        title="Selected work."
         lead="Products I designed, built and shipped through my studio, Roha Labs."
       />
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -109,15 +101,11 @@ export function Work() {
 /* ── Experience ──────────────────────────────────────────────── */
 export function Experience() {
   return (
-    <section id="experience" className="mx-auto max-w-5xl px-5 py-24 md:px-8 md:py-32">
+    <section id="experience" className="mx-auto max-w-6xl px-5 py-24 md:px-8 md:py-32">
       <SectionHead
         index="03"
         eyebrow="Experience"
-        title={
-          <>
-            Where I&apos;ve <span className="font-serif font-normal italic text-gradient">worked</span>.
-          </>
-        }
+        title="Where I've worked."
       />
       <ol className="space-y-4">
         {experience.map((c, i) => (
@@ -157,11 +145,11 @@ export function Contact() {
   return (
     <section id="contact" className="px-5 pb-12 pt-8 md:px-8">
       <Reveal>
-        <div className="relative mx-auto max-w-[90rem] overflow-hidden rounded-[2rem] border border-line-2 px-6 py-20 text-center md:py-24">
+        <div className="relative mx-auto max-w-6xl overflow-hidden rounded-[2rem] border border-line-2 px-6 py-20 text-center md:py-24">
           <div aria-hidden className="pointer-events-none absolute left-1/2 top-1/2 size-[36rem] -translate-x-1/2 -translate-y-1/2 rounded-full bg-violet/20 blur-[130px]" />
           <div className="relative">
-            <h2 className="mx-auto max-w-3xl text-4xl font-semibold leading-[1.05] md:text-6xl">
-              Let&apos;s <span className="font-serif font-normal italic text-gradient">work together</span>.
+            <h2 className="mx-auto max-w-3xl text-3xl font-semibold leading-tight md:text-5xl">
+              Let&apos;s work together.
             </h2>
             <p className="mx-auto mt-5 max-w-lg text-lg text-muted">
               Open to senior and lead engineering roles, and to building something new.
@@ -180,7 +168,7 @@ export function Contact() {
           </div>
         </div>
       </Reveal>
-      <footer className="mx-auto mt-10 flex max-w-[90rem] items-center justify-between gap-4 text-sm text-faint">
+      <footer className="mx-auto mt-10 flex max-w-6xl items-center justify-between gap-4 text-sm text-faint">
         <a href="#top" className="text-2xl" aria-label="Back to top">
           <Logo />
         </a>
