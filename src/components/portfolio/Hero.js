@@ -57,6 +57,13 @@ em{
     font-style: normal;
     color: ${t.muted};
 }
+.grad{
+    background: ${t.gradient};
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
 `
 
 const Tagline = styled(motion.p)`
@@ -173,6 +180,18 @@ img{
 }
 `
 
+const Spinner = styled(motion.div)`
+position: absolute;
+width: min(394px, 85vw);
+aspect-ratio: 1;
+border-radius: 50%;
+background: conic-gradient(from 0deg, transparent 0deg, rgba(${t.accentRgba}, 0) 30deg, ${t.accent} 130deg, ${t.accent2} 220deg, transparent 310deg);
+-webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 2px), #000 calc(100% - 2px));
+mask: radial-gradient(farthest-side, transparent calc(100% - 2px), #000 calc(100% - 2px));
+opacity: 0.85;
+pointer-events: none;
+`
+
 const Badge = styled(motion.div)`
 position: absolute;
 z-index: 3;
@@ -243,12 +262,13 @@ const Hero = () => {
                     <Kicker {...fade(0.2)}>Hi, my name is</Kicker>
                     <Name>
                         <span><motion.em {...line(0.3)} style={{ display: "inline-block" }}>Bereket</motion.em></span>
-                        <span><motion.span {...line(0.42)} style={{ display: "inline-block" }}>Zelalem.</motion.span></span>
+                        <span><motion.span {...line(0.42)} className="grad" style={{ display: "inline-block" }}>Zelalem.</motion.span></span>
                     </Name>
                     <Tagline {...fade(0.6)}>
-                        I'm a <b>Full Stack Developer &amp; VAS Engineer</b> with nearly 5 years
-                        building scalable web apps, APIs and telecom-grade digital channels —
-                        platforms that serve millions of customers every day.
+                        I'm a <b>Senior Backend &amp; VAS Systems Engineer</b> and the founder of{" "}
+                        <b>Roha Labs</b>. I build carrier-grade telecom platforms that serve
+                        millions daily — and lead 24/7 technical support across{" "}
+                        <b>LATAM, EMEA &amp; APAC</b>.
                     </Tagline>
                     <Actions {...fade(0.72)}>
                         <Primary href="#work">View my work</Primary>
@@ -272,6 +292,10 @@ const Hero = () => {
 
                 <Right>
                     <Glow />
+                    <Spinner
+                        animate={{ rotate: 360 }}
+                        transition={{ duration: 16, ease: "linear", repeat: Infinity }}
+                    />
                     <Ring
                         initial={{ opacity: 0, scale: 0.85 }}
                         animate={{ opacity: 1, scale: 1 }}
@@ -283,7 +307,7 @@ const Hero = () => {
                         <b>●</b> Open to work
                     </Badge>
                     <Badge className="bottom" {...fade(1.25)}>
-                        <b>~5</b> years experience
+                        <b>30+</b> products shipped
                     </Badge>
                 </Right>
             </Grid>

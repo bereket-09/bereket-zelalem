@@ -1,124 +1,110 @@
 // Work data
 //
-// Live = publicly accessible, deployed projects (real Visit links).
+// Live = publicly accessible, deployed projects or open-source repos (real links).
 // Enterprise = flagship production work delivered through private company
 // repositories, so shown without public source links.
 
 export const Live = [
     {
         id: "roha",
-        name: "Roha Labs — My Company",
+        name: "Roha Labs — My Studio",
         description:
-            "My software studio's corporate website — engineering carrier-grade telecom platforms (the Nova Suite — USSD, SMS, charging) and AI-assisted health & education systems. Designed and built end-to-end.",
-        tags: ["Next.js", "Three.js", "Framer Motion", "Telecom"],
-        url: "https://roha-labs.vercel.app",
+            "My software studio: 30+ products across 7 industries and 100+ repositories — carrier-grade telecom (the Nova Suite — USSD, SMS, charging), AI-assisted health & education, fintech, commerce and native desktop tools. Designed and built end-to-end.",
+        tags: ["Next.js", "Three.js", "Telecom", "AI"],
+        url: "https://rohalabs.pro.et",
     },
     {
-        id: "mesa",
-        name: "Mesa — Restaurant OS",
+        id: "nova-ussd",
+        name: "Nova USSD Platform",
         description:
-            "Full point-of-sale and operations platform for restaurants — orders, kitchen display, bar management, billing and staff administration across stations.",
-        tags: ["Next.js", "Drizzle ORM", "TanStack", "Better Auth"],
-        url: "https://restaurant.bz-solutions.com",
+            "Carrier-grade USSD suite — SS7 gateway, USSD engine, real-time charging and an operator simulator — plus Nova Flow Studio, a no-code USSD flow designer with a multi-language CMS and AI assistant.",
+        tags: ["Spring Boot", "SS7", "USSD", "Charging"],
+        url: "https://rohalabs.pro.et/work/nova-ussd",
     },
     {
-        id: "adlaunch",
-        name: "AdLaunch ET",
+        id: "devicelens",
+        name: "DeviceLens",
         description:
-            "Digital advertising & rewards platform with a custom Ad Engine — campaign orchestration, audience targeting and airtime/data reward distribution over telecom SDP.",
-        tags: ["Next.js", "Node.js", "SMPP", "Chapa"],
-        url: "https://adlaunch-next.vercel.app",
+            "Device intelligence from operator signalling — SIM↔device mapping, SIM-swap & fraud detection, EIR lists, 5G-readiness insights and device-aware campaigns.",
+        tags: ["Telecom", "Signalling", "Analytics"],
+        url: "https://rohalabs.pro.et/work/devicelens",
     },
     {
-        id: "eshop",
-        name: "Multi-Vendor E-Shop",
+        id: "termdeck",
+        name: "TermDeck",
         description:
-            "Multi-vendor e-commerce platform built on the MERN stack with real-time updates, vendor dashboards and order management.",
-        tags: ["MERN", "Socket.io", "Redux"],
-        url: "https://e-shop-mern-rho.vercel.app",
+            "Native macOS SSH / SFTP / RDP / AWS-SSM session manager with a Keychain-backed vault, file browser, live server stats and AI agents that never see your passwords.",
+        tags: ["Swift", "macOS", "DevTools"],
+        url: "https://rohalabs.pro.et/work/termdeck",
     },
     {
-        id: "karismed-sales",
-        name: "Karismed Pharmacy — Sales",
+        id: "telecom-class",
+        name: "Telecom Class",
         description:
-            "Pharmacy sales and inventory portal for Karismed — point-of-sale, stock control and reporting for retail pharmacy operations.",
-        tags: ["CodeIgniter", "PHP", "MySQL"],
-        url: "https://sales.karismed-pharmacy.com/",
+            "Hands-on courses on SS7, Diameter and core-network engineering — teaching how real carrier signalling and charging systems are built.",
+        tags: ["Education", "SS7", "Diameter"],
+        url: "https://telecom-class.vercel.app",
     },
     {
-        id: "karismed-vita",
-        name: "Karismed Vita — Sales",
+        id: "gleam",
+        name: "Gleam · open source",
         description:
-            "Dedicated sales and distribution portal for the Karismed Vita product line, sharing the same pharmacy operations engine.",
-        tags: ["CodeIgniter", "PHP", "MySQL"],
-        url: "https://vita-sales.karismed-pharmacy.com/",
+            "SwiftUI macOS system cleaner — reclaim disk space through a fast, native interface. Free and open source.",
+        tags: ["Swift", "SwiftUI", "macOS"],
+        url: "https://github.com/bereket-09/gleam",
     },
     {
-        id: "ledger",
-        name: "Digital Ledger",
+        id: "ethiolance",
+        name: "EthioLance · open source",
         description:
-            "Mini-application demo for digital financial record-keeping — secure tracking and management of transactions and balances.",
-        tags: ["Next.js", "FinTech", "Mini App"],
-        url: "https://digital-ledger-platform-ysg7.vercel.app/",
+            "Ethiopian freelance marketplace with escrow-based milestone payments and Telegram notifications.",
+        tags: ["Full-stack", "Payments", "Telegram"],
+        url: "https://github.com/bereket-09/EthioLance",
     },
     {
-        id: "ethiodevs",
-        name: "Ethio Devs",
+        id: "keypulse",
+        name: "KeyPulse · open source",
         description:
-            "A platform for the Ethiopian software development community — resources and a home for local developers.",
-        tags: ["Next.js", "Community"],
-        url: "https://ethio-devs.vercel.app/",
-    },
-    {
-        id: "sydro",
-        name: "Sydro",
-        description:
-            "The live platform of Sydro, where I currently work as a Backend Developer — building and scaling the services, APIs and data layer behind the product.",
-        tags: ["Backend", "APIs", "Current role"],
-        url: "https://www.sydro.live/",
+            "API-key gateway — scoped keys, rate limiting and usage analytics for protecting and metering APIs.",
+        tags: ["Node.js", "API", "Security"],
+        url: "https://github.com/bereket-09/keypulse-fullstack",
     },
 ]
 
 export const Enterprise = [
     {
         id: "ibex",
-        name: "IBEX USSD & Messaging Platform",
+        name: "iBEX USSD & Messaging Platform",
         featured: true,
         description:
-            "Core USSD & messaging platform powering self-service, M-PESA financial services and enterprise integrations for millions of Safaricom Ethiopia subscribers. My flagship telecom platform — recognized by Safaricom Group leadership.",
-        tags: ["Spring Boot", "Node.js", "MongoDB", "Dragonfly", "M-PESA"],
+            "Core USSD, messaging and real-time charging platform powering self-service and financial services for millions of Safaricom Ethiopia subscribers daily. Architected and led from the ground up — recognized by Safaricom Group leadership as a flagship, carrier-grade build.",
+        tags: ["Spring Boot", "Node.js", "MongoDB", "Dragonfly", "SMPP"],
+    },
+    {
+        id: "injera",
+        name: "iNJERA Platform",
+        description:
+            "Companion carrier-grade platform engineered alongside iBEX — high-concurrency service delivery with real-time charging and core-network integration.",
+        tags: ["Spring Boot", "Charging", "Core Network"],
     },
     {
         id: "superapp",
         name: "Digital Lifestyle Super App",
         description:
-            "Telecom-agnostic super app with a mini-app framework, centralized game engine and local + international payment integrations (M-PESA, Stripe, Play & App Store).",
-        tags: ["Flutter", "Next.js", "Nakama", "Stripe", "Kubernetes"],
+            "Mobile super app with a mini-app framework, centralized game engine and local + international payment integrations (M-PESA, Stripe, Play & App Store).",
+        tags: ["Flutter", "Next.js", "Stripe", "Kubernetes"],
     },
     {
         id: "trivia",
-        name: "SMS Trivia Platform",
+        name: "SMS Trivia & Engagement",
         description:
-            "SMS-based customer engagement platform serving 200k+ daily participants, integrated with telecom charging, CRM, BSS and SDP systems.",
-        tags: ["Angular", "Node.js", "RabbitMQ", "Charging GW"],
-    },
-    {
-        id: "azzly",
-        name: "AZZLY Rize",
-        description:
-            "Healthcare & telemedicine platform used across the US — led the Angular 7 → 9 migration and built patient, clinical and telemedicine workflows.",
-        tags: ["Angular", "TypeScript", "REST"],
-    },
-    {
-        id: "omnidantis",
-        name: "OmniDantis Marketplace",
-        description:
-            "Investment & venture engagement platform connecting entrepreneurs and investors to publish opportunities, negotiate stakes and fund initiatives.",
-        tags: ["Angular", "Spring Boot", "MySQL", "AWS"],
+            "SMS-based customer engagement platform serving large daily audiences, integrated with telecom charging, CRM, BSS and service-delivery systems.",
+        tags: ["Node.js", "RabbitMQ", "Charging GW", "SDP"],
     },
 ]
 
 export const Profiles = [
     { label: "GitHub", url: "https://github.com/bereket-09" },
-    { label: "Arc.dev", url: "https://arc.dev/@bereketyezelalem?preview=1" },
+    { label: "Roha Labs", url: "https://rohalabs.pro.et" },
+    { label: "LinkedIn", url: "https://www.linkedin.com/in/bereket-zelalem/" },
 ]

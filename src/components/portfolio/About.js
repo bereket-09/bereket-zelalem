@@ -65,17 +65,17 @@ const About = () => {
                 <Grid>
                     <Copy {...reveal}>
                         <p>
-                            I'm a <b>Senior Software Engineer</b> with nearly 5 years across full-stack
-                            development, telecom Value-Added Services and platform engineering,
-                            based in Ethiopia.
+                            I'm a <b>Senior Backend &amp; VAS Systems Engineer</b> with nearly 5 years
+                            across telecom value-added services, backend architecture and platform
+                            engineering, based in Ethiopia.
                         </p>
                         <p>
-                            I've designed, built and operated <b>enterprise-grade web apps, APIs and
-                            digital channels</b> — USSD, SMS, M-PESA and FinTech flows — that serve
-                            millions of customers. Today I'm a Senior Backend Developer at
-                            InfraTech Software Solutions; previously I led Digital Channels and
-                            engineered VAS platforms at <b>Safaricom Ethiopia</b>, where my work was
-                            recognized by Safaricom Group leadership.
+                            I architected and operated <b>carrier-grade USSD, messaging and charging
+                            platforms</b> — my iBEX work at <b>Safaricom Ethiopia</b> serves millions
+                            of transactions a day and was recognized by Safaricom Group leadership.
+                            Today I lead <b>24/7 technical support across LATAM, EMEA &amp; APAC</b> at
+                            PAiCore Technology, work as a Senior Backend Developer, and ship products
+                            end-to-end through my studio, <a href="https://rohalabs.pro.et" target="_blank" rel="noreferrer">Roha Labs</a>.
                         </p>
                         <p>
                             I care about clean systems, observability and high availability — and I

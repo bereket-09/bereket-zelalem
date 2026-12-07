@@ -36,6 +36,11 @@ export const portfolio = {
     accentDim: "rgba(91, 200, 165, 0.14)",
     accentRgba: "91, 200, 165",
 
+    // Secondary hue + gradient for modern highlights (name, logo, rings).
+    accent2: "#49B6FF",
+    accent2Rgba: "73, 182, 255",
+    gradient: "linear-gradient(115deg, #5BC8A5 0%, #49B6FF 100%)",
+
     display: "'Space Grotesk', sans-serif",
     body: "'Karla', sans-serif",
     mono: "'JetBrains Mono', monospace",

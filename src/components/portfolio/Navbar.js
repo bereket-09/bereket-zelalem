@@ -25,7 +25,24 @@ font-family: 'Pacifico', cursive;
 font-size: 1.6rem;
 color: ${t.text};
 letter-spacing: 0.5px;
-span{ color: ${t.accent}; }
+display: inline-flex;
+transition: transform 0.25s ease;
+
+span{
+    background: ${t.gradient};
+    background-size: 220% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    animation: bzshimmer 4.5s linear infinite;
+}
+
+&:hover{ transform: translateY(-1px) scale(1.05); }
+
+@keyframes bzshimmer{
+    to { background-position: 220% center; }
+}
 `
 
 const Nav = styled.nav`
