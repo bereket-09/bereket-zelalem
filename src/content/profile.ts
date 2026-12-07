@@ -46,7 +46,7 @@ export const skills: { group: string; items: string[] }[] = [
 ];
 
 /** The products shown on the portfolio — a handful; the rest live on Roha Labs. */
-export const selectedSlugs = ["nova-sms", "devicelens", "auramed-pharmacy", "digital-campus", "termdeck", "kemer"];
+export const selectedSlugs = ["nova-sms", "devicelens", "auramed-pharmacy", "digital-campus", "rohaxterm", "kemer"];
 
 export type Role = { title: string; period: string; summary: string; tags: string[] };
 export type Company = {

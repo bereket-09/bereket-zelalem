@@ -205,7 +205,7 @@ export function Work() {
   const mobile = shot(campus, "ddu-mobile.webp");
 
   return (
-    <section id="work" className="relative mx-auto max-w-6xl px-5 py-24 md:px-8 md:py-32">
+    <section id="work" className="relative mx-auto max-w-7xl px-5 py-24 md:px-8 md:py-32">
       <SectionHead
         index="02"
         eyebrow="Selected work"
@@ -217,7 +217,7 @@ export function Work() {
         lead="A few products I designed, built and shipped through my studio, Roha Labs — click any of them for the full case study."
       />
 
-      <div className="grid gap-4 lg:auto-rows-[268px] lg:grid-cols-6">
+      <div className="grid gap-5 lg:auto-rows-[300px] lg:grid-cols-6 lg:gap-6">
         {/* 01 — feature: two overlapping windows */}
         <Reveal className="lg:col-span-4 lg:row-span-2">
           <Tile p={nova} className="min-h-[520px] lg:min-h-0">
@@ -282,7 +282,7 @@ export function Work() {
           href={person.links.rohaWork}
           target="_blank"
           rel="noreferrer"
-          className="group mt-4 flex flex-col items-start justify-between gap-4 overflow-hidden rounded-3xl border border-line-2 bg-panel p-6 transition-colors hover:border-accent/50 sm:flex-row sm:items-center md:p-8"
+          className="group mt-5 flex flex-col items-start justify-between gap-4 overflow-hidden rounded-3xl lg:mt-6 border border-line-2 bg-panel p-6 transition-colors hover:border-accent/50 sm:flex-row sm:items-center md:p-8"
         >
           <div>
             <p className="text-xl font-semibold md:text-2xl">

@@ -101,7 +101,7 @@ export const projects: Project[] = [
     stack: ["Next.js", "NestJS", "Kotlin", "Spring Boot", "SMPP", "NATS", "PostgreSQL", "Redis"],
   },
   {
-    slug: "termdeck",
+    slug: "rohaxterm",
     name: "RohaXterm",
     kind: "Native macOS app",
     industry: "Developer tools",
