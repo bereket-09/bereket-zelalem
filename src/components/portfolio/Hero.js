@@ -85,8 +85,8 @@ gap: 1rem;
 const Primary = styled.a`
 font-family: ${t.mono};
 font-size: 0.9rem;
-background-color: ${t.accent};
-color: #08110d;
+background: ${t.gradient};
+color: ${t.bg};
 padding: 0.85rem 1.6rem;
 border-radius: 999px;
 font-weight: 600;
@@ -151,7 +151,7 @@ filter: blur(10px);
 
 const Ring = styled(motion.div)`
 position: relative;
-width: min(360px, 78vw);
+width: min(460px, 88vw);
 aspect-ratio: 1;
 border-radius: 50%;
 display: grid;
@@ -173,7 +173,7 @@ overflow: hidden;
 
 img{
     position: relative;
-    width: 84%;
+    width: 90%;
     height: auto;
     z-index: 2;
     filter: drop-shadow(0 24px 40px rgba(0,0,0,0.55));
@@ -182,7 +182,7 @@ img{
 
 const Spinner = styled(motion.div)`
 position: absolute;
-width: min(394px, 85vw);
+width: min(498px, 94vw);
 aspect-ratio: 1;
 border-radius: 50%;
 background: conic-gradient(from 0deg, transparent 0deg, rgba(${t.accentRgba}, 0) 30deg, ${t.accent} 130deg, ${t.accent2} 220deg, transparent 310deg);

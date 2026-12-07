@@ -37,9 +37,11 @@ export const portfolio = {
     accentRgba: "91, 200, 165",
 
     // Secondary hue + gradient for modern highlights (name, logo, rings).
-    accent2: "#49B6FF",
-    accent2Rgba: "73, 182, 255",
-    gradient: "linear-gradient(115deg, #5BC8A5 0%, #49B6FF 100%)",
+    // Kept in the emerald→teal family so the logo and headline stay on-brand
+    // with the green accent used everywhere else.
+    accent2: "#36E0C0",
+    accent2Rgba: "54, 224, 192",
+    gradient: "linear-gradient(115deg, #5BC8A5 0%, #36E0C0 100%)",
 
     display: "'Space Grotesk', sans-serif",
     body: "'Karla', sans-serif",
