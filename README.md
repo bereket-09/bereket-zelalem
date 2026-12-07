@@ -6,13 +6,10 @@ Personal portfolio of **Bereket Zelalem** — senior backend & full-stack engine
 
 ## What's on the page
 
-- **Hero** — positioning, a rotating role line, and a stacked deck of real product screens with live stats
-- **Expertise** — backend & architecture, telecom core, AI, full-stack, mobile & desktop, DevOps, team leadership, delivery
-- **Selected work** — six flagship products, each with a screenshot gallery, outcomes, stack and links
-- **Full catalogue** — every shipped product, filterable by capability, with a screenshot lightbox
-- **Case study** — iBEX, the USSD platform at Safaricom Ethiopia
-- **Leadership** — 24/7 technical support across three regions
-- **Experience** — roles grouped by company, LinkedIn-style
+- **Hero** — who I am, a rotating role line, real product screens and four key numbers
+- **What I do** — six short capability lines
+- **Selected work** — six products, each linking to its case study; the full catalogue lives on [Roha Labs](https://rohalabs.pro.et/work)
+- **Experience** — roles grouped by company
 - **Contact**
 
 ## Stack
@@ -31,7 +28,7 @@ npm run build   # production build
 
 All copy lives in `src/content/`:
 
-- `profile.ts` — roles, stats, expertise, leadership, case study, experience
+- `profile.ts` — roles, stats, what I do, selected projects, experience
 - `work.ts` — the product catalogue (shared with the Roha Labs site); screenshots in `public/work/`
 
 Edit data, not components.

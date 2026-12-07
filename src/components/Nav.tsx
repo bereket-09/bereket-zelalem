@@ -16,9 +16,8 @@ function ScrollProgress() {
 }
 
 const links = [
+  { href: "#about", label: "About" },
   { href: "#work", label: "Work" },
-  { href: "#expertise", label: "Expertise" },
-  { href: "#leadership", label: "Leadership" },
   { href: "#experience", label: "Experience" },
 ];
 

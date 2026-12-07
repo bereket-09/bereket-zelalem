@@ -83,44 +83,10 @@ function Deck() {
         </div>
       </motion.div>
 
-      <StatChip className="left-[-2%] top-[6%]" delay={1.0} dot="bg-amber">
-        <b className="text-amber">Millions</b> of transactions / day
-      </StatChip>
-      <StatChip className="right-[-3%] top-[44%]" delay={1.15} dot="bg-cyan">
-        24/7 · <b className="text-cyan">LATAM · EMEA · APAC</b>
-      </StatChip>
-      <StatChip className="bottom-[-4%] right-[10%]" delay={1.3} dot="bg-violet">
-        <b className="text-violet">30+</b> products shipped
-      </StatChip>
     </div>
   );
 }
 
-function StatChip({
-  children,
-  className,
-  delay,
-  dot,
-}: {
-  children: React.ReactNode;
-  className: string;
-  delay: number;
-  dot: string;
-}) {
-  return (
-    <motion.div
-      initial={{ opacity: 0, scale: 0.9 }}
-      animate={{ opacity: 1, scale: 1 }}
-      transition={{ duration: 0.6, ease, delay }}
-      className={`absolute z-10 hidden sm:block ${className}`}
-    >
-      <div className="animate-float flex items-center gap-2 rounded-full border border-line-2 bg-ink/80 px-3.5 py-2 font-mono text-[0.72rem] text-muted shadow-xl backdrop-blur-md">
-        <span className={`size-1.5 rounded-full ${dot}`} />
-        <span>{children}</span>
-      </div>
-    </motion.div>
-  );
-}
 
 export function Hero() {
   return (
@@ -177,9 +143,8 @@ export function Hero() {
             transition={{ duration: 0.8, ease, delay: 0.35 }}
             className="mt-5 max-w-xl text-base leading-relaxed text-muted md:text-lg"
           >
-            Senior backend &amp; full-stack engineer and AI-focused builder with 5+ years shipping carrier-grade telecom
-            platforms, ERPs, mobile apps and AI products — from architecture and DevOps to production. Today I lead 24/7
-            technical support across three regions and run my studio,{" "}
+            Senior backend &amp; full-stack engineer with 5+ years shipping telecom platforms, ERPs, mobile apps and AI
+            products. I lead 24/7 technical support across three regions and build products at{" "}
             <a href={person.links.roha} target="_blank" rel="noreferrer" className="text-fg underline decoration-violet/60 underline-offset-4 hover:decoration-cyan">
               Roha Labs
             </a>
@@ -212,7 +177,7 @@ export function Hero() {
 
       {/* stats */}
       <div className="relative mx-auto mt-20 max-w-[90rem] px-5 md:mt-28 md:px-8">
-        <dl className="grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-3 lg:grid-cols-5">
+        <dl className="grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-line bg-line lg:grid-cols-4">
           {stats.map((s, i) => (
             <motion.div
               key={s.label}
@@ -220,7 +185,7 @@ export function Hero() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6, ease, delay: i * 0.07 }}
-              className={`flex flex-col-reverse bg-ink-2 px-6 py-6 ${i === stats.length - 1 ? "col-span-2 sm:col-span-1" : ""}`}
+              className="flex flex-col-reverse bg-ink-2 px-6 py-6"
             >
               <dt className="mt-1 text-sm text-muted">{s.label}</dt>
               <dd className="text-3xl font-semibold tracking-tight md:text-4xl">

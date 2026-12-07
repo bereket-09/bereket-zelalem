@@ -1,9 +1,6 @@
 import { Nav } from "@/components/Nav";
 import { Hero } from "@/components/Hero";
-import { Expertise, Marquee } from "@/components/Expertise";
-import { FeaturedWork } from "@/components/FeaturedWork";
-import { ProductGrid } from "@/components/ProductGrid";
-import { CaseStudy, Contact, Experience, Leadership } from "@/components/Sections";
+import { Contact, Experience, WhatIDo, Work } from "@/components/Sections";
 import { MotionRoot } from "@/components/Reveal";
 
 export default function Home() {
@@ -12,14 +9,8 @@ export default function Home() {
       <Nav />
       <main>
         <Hero />
-        <div className="mt-24">
-          <Marquee />
-        </div>
-        <Expertise />
-        <FeaturedWork />
-        <ProductGrid />
-        <CaseStudy />
-        <Leadership />
+        <WhatIDo />
+        <Work />
         <Experience />
         <Contact />
       </main>
