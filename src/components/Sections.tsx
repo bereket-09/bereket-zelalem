@@ -149,8 +149,8 @@ function Tile({ p, className = "", children }: { p: Project; className?: string;
 function Title({ p, big = false }: { p: Project; big?: boolean }) {
   return (
     <>
-      <h3 className={`mt-3 font-semibold leading-tight ${big ? "text-3xl md:text-4xl" : "text-xl md:text-2xl"}`}>{p.name}</h3>
-      <p className={`mt-2 text-muted ${big ? "max-w-sm text-lg" : "text-sm"}`}>{p.tagline ?? p.kind}</p>
+      <h3 className={`mt-3 font-semibold leading-tight ${big ? "text-3xl md:text-[2.15rem]" : "text-xl"}`}>{p.name}</h3>
+      <p className={`mt-2 text-muted ${big ? "max-w-sm" : "text-sm"}`}>{p.tagline ?? p.kind}</p>
     </>
   );
 }
@@ -177,24 +177,20 @@ function CoverTile({ p, n, src, className = "" }: { p: Project; n: number; src: 
   );
 }
 
-/** Text on the left, a tilted window sliding in from the right. */
-function WideTile({ p, n, src, className = "" }: { p: Project; n: number; src: string; className?: string }) {
+/** Title up top, the product window peeking up from the bottom edge. */
+function PeekTile({ p, n, src, children }: { p: Project; n: number; src: string; children?: ReactNode }) {
   const s = shot(p, src);
   return (
-    <Tile p={p} className={`min-h-[300px] lg:min-h-0 ${className}`}>
-      <div aria-hidden className="absolute -left-16 -top-16 size-60 rounded-full bg-accent/10 blur-3xl" />
-      <div className="relative z-10 flex h-full max-w-[19rem] flex-col justify-end p-6 md:p-7">
+    <Tile p={p} className="min-h-[400px]">
+      <div aria-hidden className="absolute -left-16 -top-16 size-56 rounded-full bg-accent/10 blur-3xl" />
+      <div className="relative z-10 p-6 md:p-7">
         <Meta n={n} p={p} />
         <Title p={p} />
-        <div className="mt-4 flex flex-wrap gap-1.5">
-          {p.stack.slice(0, 3).map((t) => (
-            <Chip key={t}>{t}</Chip>
-          ))}
-        </div>
       </div>
-      <div className="absolute -bottom-16 -right-10 hidden w-[58%] rotate-[-3deg] transition-transform duration-700 group-hover:-translate-y-3 group-hover:rotate-[-1deg] sm:block">
-        <Frame src={s.src} alt={s.alt} pos={s.pos} sizes="460px" />
+      <div className="absolute -bottom-10 left-7 w-[105%] rotate-[-2deg] transition-transform duration-700 group-hover:-translate-y-3 group-hover:rotate-0">
+        <Frame src={s.src} alt={s.alt} pos={s.pos} sizes="(min-width: 1024px) 420px, 100vw" />
       </div>
+      {children}
     </Tile>
   );
 }
@@ -203,6 +199,8 @@ export function Work() {
   const list = selectedSlugs.map(bySlug).filter(Boolean);
   const [nova, devicelens, auramed, campus, xterm, kemer] = list;
   const mobile = shot(campus, "ddu-mobile.webp");
+  const fraud = shot(nova, "nova-sms-fraud.webp");
+  const routing = shot(nova, "nova-sms-routing.webp");
 
   return (
     <section id="work" className="relative mx-auto max-w-7xl px-5 py-24 md:px-8 md:py-32">
@@ -217,26 +215,26 @@ export function Work() {
         lead="A few products I designed, built and shipped through my studio, Roha Labs — click any of them for the full case study."
       />
 
-      <div className="grid gap-5 lg:auto-rows-[300px] lg:grid-cols-6 lg:gap-6">
-        {/* 01 — feature: two overlapping windows */}
+      {/* featured row: one hero product + two stacked */}
+      <div className="grid gap-6 lg:auto-rows-[232px] lg:grid-cols-6">
         <Reveal className="lg:col-span-4 lg:row-span-2">
-          <Tile p={nova} className="min-h-[520px] lg:min-h-0">
-            <div aria-hidden className="absolute -right-24 -top-24 size-96 rounded-full bg-accent/20 blur-[110px]" />
-            <div aria-hidden className="bg-grid mask-fade-b absolute inset-0 opacity-40" />
-            <div className="relative z-10 p-7 md:p-9">
+          <Tile p={nova} className="min-h-[480px] lg:min-h-0">
+            <div aria-hidden className="absolute -right-24 -top-24 size-96 rounded-full bg-accent/15 blur-[110px]" />
+            <div aria-hidden className="bg-grid mask-fade-b absolute inset-0 opacity-30" />
+            <div className="relative z-10 max-w-md p-7 md:p-8">
               <Meta n={1} p={nova} />
               <Title p={nova} big />
-              <div className="mt-5 flex flex-wrap gap-1.5">
-                {nova.stack.slice(0, 5).map((t) => (
+              <div className="mt-4 flex flex-wrap gap-1.5">
+                {nova.stack.slice(0, 4).map((t) => (
                   <Chip key={t}>{t}</Chip>
                 ))}
               </div>
             </div>
-            <div className="absolute bottom-10 left-6 w-[44%] rotate-[4deg] transition-transform duration-700 group-hover:rotate-[2deg] md:left-9">
-              <Frame src={shot(nova, "nova-sms-fraud.webp").src} alt={shot(nova, "nova-sms-fraud.webp").alt} sizes="340px" />
+            <div className="absolute bottom-8 left-8 hidden w-[34%] rotate-[4deg] transition-transform duration-700 group-hover:rotate-[2deg] sm:block">
+              <Frame src={fraud.src} alt={fraud.alt} sizes="300px" />
             </div>
-            <div className="absolute -bottom-12 -right-8 w-[68%] rotate-[-3deg] transition-transform duration-700 group-hover:-translate-y-3 group-hover:rotate-[-1deg]">
-              <Frame src={shot(nova, "nova-sms-routing.webp").src} alt={shot(nova, "nova-sms-routing.webp").alt} sizes="520px" />
+            <div className="absolute -bottom-10 -right-6 w-[80%] rotate-[-3deg] transition-transform duration-700 group-hover:-translate-y-3 group-hover:rotate-[-1deg] sm:w-[58%]">
+              <Frame src={routing.src} alt={routing.alt} sizes="480px" />
             </div>
           </Tile>
         </Reveal>
@@ -247,33 +245,26 @@ export function Work() {
         <Reveal delay={0.12} className="lg:col-span-2">
           <CoverTile p={auramed} n={3} src="auramed-pos.webp" />
         </Reveal>
+      </div>
 
-        {/* 04 — tall: portal window with the phone app floating over it */}
-        <Reveal className="lg:col-span-2 lg:row-span-2">
-          <Tile p={campus} className="min-h-[520px] lg:min-h-0">
-            <div aria-hidden className="absolute -bottom-24 -left-20 size-72 rounded-full bg-accent2/15 blur-[90px]" />
-            <div className="relative z-10 p-6 md:p-7">
-              <Meta n={4} p={campus} />
-              <Title p={campus} />
-            </div>
-            <div className="absolute -right-24 bottom-24 w-[115%] rotate-[3deg] transition-transform duration-700 group-hover:rotate-[1deg]">
-              <Frame src={shot(campus, "ddu-portal-ask.webp").src} alt={shot(campus, "ddu-portal-ask.webp").alt} sizes="420px" />
-            </div>
-            <div className="animate-float absolute bottom-6 left-7 w-[36%]">
-              <div className="-rotate-6 overflow-hidden rounded-[1.4rem] border-4 border-panel-2 bg-ink-2 shadow-[0_30px_60px_-20px_rgb(0_0_0/0.9)]">
+      {/* second row: three equal cards, windows peeking up */}
+      <div className="mt-6 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <Reveal>
+          <PeekTile p={campus} n={4} src="ddu-portal-ask.webp">
+            <div className="animate-float absolute bottom-5 right-6 z-10 w-[24%]">
+              <div className="rotate-6 overflow-hidden rounded-[1.2rem] border-4 border-panel-2 bg-ink-2 shadow-[0_30px_60px_-20px_rgb(0_0_0/0.9)]">
                 <div className="relative aspect-[9/19]">
-                  <Image src={mobile.src} alt={mobile.alt} fill sizes="140px" className="object-cover object-top" />
+                  <Image src={mobile.src} alt={mobile.alt} fill sizes="110px" className="object-cover object-top" />
                 </div>
               </div>
             </div>
-          </Tile>
+          </PeekTile>
         </Reveal>
-
-        <Reveal delay={0.06} className="lg:col-span-4">
-          <WideTile p={xterm} n={5} src="termdeck-terminal.webp" />
+        <Reveal delay={0.06}>
+          <PeekTile p={xterm} n={5} src="termdeck-terminal.webp" />
         </Reveal>
-        <Reveal delay={0.12} className="lg:col-span-4">
-          <WideTile p={kemer} n={6} src="kemer-teacher-overview.webp" />
+        <Reveal delay={0.12} className="md:col-span-2 lg:col-span-1">
+          <PeekTile p={kemer} n={6} src="kemer-teacher-overview.webp" />
         </Reveal>
       </div>
 
@@ -282,7 +273,7 @@ export function Work() {
           href={person.links.rohaWork}
           target="_blank"
           rel="noreferrer"
-          className="group mt-5 flex flex-col items-start justify-between gap-4 overflow-hidden rounded-3xl lg:mt-6 border border-line-2 bg-panel p-6 transition-colors hover:border-accent/50 sm:flex-row sm:items-center md:p-8"
+          className="group mt-6 flex flex-col items-start justify-between gap-4 overflow-hidden rounded-3xl border border-line-2 bg-panel p-6 transition-colors hover:border-accent/50 sm:flex-row sm:items-center md:p-8"
         >
           <div>
             <p className="text-xl font-semibold md:text-2xl">
